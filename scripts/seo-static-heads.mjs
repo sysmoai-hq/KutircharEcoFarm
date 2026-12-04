@@ -33,7 +33,7 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g
 function replaceOnce(html, re, value, label) {
   const matches = html.match(new RegExp(re.source, "g")) || [];
   if (matches.length !== 1) throw new Error(`seo-static-heads: expected 1 ${label}, found ${matches.length}`);
-  return html.replace(re, value);
+  return html.replace(re, () => value); // function form: no $-pattern expansion
 }
 
 function renderHead(path, route) {

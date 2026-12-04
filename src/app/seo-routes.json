@@ -4,11 +4,11 @@
     "/": {
       "bn": {
         "title": "কুটিরচর ইকোফার্ম | ছাগলভিত্তিক চক্রাকার খামার, সিরাজগঞ্জ",
-        "description": "সিরাজগঞ্জের কামারখন্দে প্রমাণভিত্তিক, পর্যায়ক্রমিক খামার প্রকল্প: যাচাইকৃত সিমেনে ছাগলের জাত উন্নয়ন, ঘাস ও সাইলেজ, বায়োগ্যাস, বায়ো-স্লারি সার ও সোলার। এখন যাচাই ও ভিত্তি পর্যায়ে।"
+        "description": "সিরাজগঞ্জের কামারখন্দে প্রমাণভিত্তিক, পর্যায়ক্রমিক খামার: যাচাইকৃত সিমেনে ছাগলের জাত উন্নয়ন, ঘাস-সাইলেজ, বায়োগ্যাস ও বায়ো-স্লারি সার। এখন যাচাই পর্যায়ে।"
       },
       "en": {
         "title": "Kutirchar EcoFarm | Goat-First Circular Farm, Sirajganj",
-        "description": "A proof-based, phased farm project in Kamarkhanda, Sirajganj: goat breed improvement with verified semen, grass and silage, biogas, bio-slurry and solar. Now in the verification and foundation phase."
+        "description": "A proof-based, phased farm in Kamarkhanda, Sirajganj: goat breeding with verified semen, grass and silage, biogas and bio-slurry. Now in verification."
       }
     },
     "/project": {
@@ -104,21 +104,33 @@
     "/executive-summary": {
       "bn": {
         "title": "নির্বাহী সারসংক্ষেপ | কুটিরচর ইকোফার্ম",
-        "description": "এক পাতায় কুটিরচর ইকোফার্ম: ছাগল-প্রথম জাত উন্নয়ন, বায়োগ্যাস আর যাচাইকৃত আয়ের ওপর দাঁড়ানো পর্যায়ক্রমিক পাইলট খামার।"
+        "description": "এক পাতায় কুটিরচর ইকোফার্ম: ছাগলভিত্তিক জাত উন্নয়ন ও বায়োগ্যাসের পর্যায়ক্রমিক পাইলট পরিকল্পনা, যেখানে যাচাইকৃত আয়কে অগ্রাধিকার দেওয়া হয়।"
       },
       "en": {
         "title": "Executive Summary | Kutirchar EcoFarm",
-        "description": "Kutirchar EcoFarm on one page: a phased pilot farm built on goat-first breed improvement, biogas and verified income."
+        "description": "Kutirchar EcoFarm on one page: a phased pilot plan for goat-first breed improvement and biogas that prioritises verified income."
       }
     },
     "/brand-guide": {
       "noindex": true,
-      "bn": { "title": "ব্র্যান্ড গাইড | কুটিরচর ইকোফার্ম", "description": "কুটিরচর ইকোফার্মের ব্র্যান্ড পরিচিতি নির্দেশিকা।" },
-      "en": { "title": "Brand Guide | Kutirchar EcoFarm", "description": "Kutirchar EcoFarm brand identity guide." }
+      "bn": {
+        "title": "ব্র্যান্ড গাইড | কুটিরচর ইকোফার্ম",
+        "description": "কুটিরচর ইকোফার্মের ব্র্যান্ড পরিচিতি নির্দেশিকা।"
+      },
+      "en": {
+        "title": "Brand Guide | Kutirchar EcoFarm",
+        "description": "Kutirchar EcoFarm brand identity guide."
+      }
     }
   },
   "notFound": {
-    "bn": { "title": "পাতা পাওয়া যায়নি | কুটিরচর ইকোফার্ম", "description": "আপনি যে পাতাটি খুঁজছেন তা নেই।" },
-    "en": { "title": "Page Not Found | Kutirchar EcoFarm", "description": "The page you are looking for does not exist." }
+    "bn": {
+      "title": "পাতা পাওয়া যায়নি | কুটিরচর ইকোফার্ম",
+      "description": "আপনি যে পাতাটি খুঁজছেন তা নেই।"
+    },
+    "en": {
+      "title": "Page Not Found | Kutirchar EcoFarm",
+      "description": "The page you are looking for does not exist."
+    }
   }
 }
