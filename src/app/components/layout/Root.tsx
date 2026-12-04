@@ -3,6 +3,7 @@ import { Outlet, NavLink, Link, useLocation, useNavigate } from "react-router";
 import logoIcon from "../../../imports/image.webp";
 import { BRAND, COLORS, FONTS } from "../../brand";
 import { useLocale, useT } from "../shared/i18n";
+import { useRouteSeo } from "../shared/useRouteSeo";
 
 const navItems = [
   { to: "/",           labelKey: "nav.home" },
@@ -46,25 +47,9 @@ export function Root() {
     return () => window.removeEventListener("keydown", onKey);
   }, [menuOpen]);
 
-  // Dynamic page titles
-  useEffect(() => {
-    const titles: Record<string, string> = {
-      "/":           "Home | Kutirchar EcoFarm",
-      "/project":    "The Project | Kutirchar EcoFarm",
-      "/proof":      "Proof & Governance | Kutirchar EcoFarm",
-      "/ecosystem":  "Circular Ecosystem | Kutirchar EcoFarm",
-      "/products":   "Products & Services | Kutirchar EcoFarm",
-      "/digital":    "Digital Infrastructure | Kutirchar EcoFarm",
-      "/updates":    "Updates & Reports | Kutirchar EcoFarm",
-      "/contact":    "Contact & Partnership | Kutirchar EcoFarm",
-      "/faq":        "FAQ | Kutirchar EcoFarm",
-      "/privacy":    "Privacy Policy | Kutirchar EcoFarm",
-      "/executive-summary": "Executive Summary | Kutirchar EcoFarm",
-    };
-    if (!pathname.startsWith("/brand-guide")) {
-      document.title = titles[pathname] || "Kutirchar EcoFarm";
-    }
-  }, [pathname]);
+  // Per-route title, description, canonical, robots and Open Graph tags
+  // (data: src/app/seo-routes.json, shared with the static build step).
+  useRouteSeo(pathname, locale);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
