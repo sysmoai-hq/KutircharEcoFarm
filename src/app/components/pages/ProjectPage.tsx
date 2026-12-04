@@ -53,25 +53,7 @@ export function ProjectPage() {
         </div>
       </PageSection>
 
-      {/* Bangladesh Dairy Context */}
-      <PageSection bg={COLORS.fieldMist}>
-        <SectionHeading title={T("project.bdDairyContext")} subtitle={T("project.bdDairyDesc")} />
-      </PageSection>
-
-      {/* Climate Adaptation Plan */}
-      <PageSection>
-        <SectionHeading title={T("project.bdClimatePlan")} subtitle={T("project.bdClimatePlanDesc")} />
-      </PageSection>
-
-      {/* Community Impact */}
-      <PageSection bg={COLORS.fieldMist}>
-        <SectionHeading title={T("project.bdCommunityImpact")} subtitle={T("project.bdCommunityImpactDesc")} />
-      </PageSection>
-
-      {/* Food Security */}
-      <PageSection>
-        <SectionHeading title={T("project.bdFoodSecurity")} subtitle={T("project.bdFoodSecurityDesc")} />
-      </PageSection>
+      {/* Bangladesh context sections (dairy, climate, community, food security) are hidden until real copy exists; their i18n descriptions are still placeholders. */}
 
       {/* Location */}
       <PageSection bg={COLORS.fieldMist}>
