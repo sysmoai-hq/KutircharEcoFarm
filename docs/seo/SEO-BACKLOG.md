@@ -4,12 +4,12 @@ Ranked by impact ÷ effort. One topic per PR. **Emon** = needs his decision or f
 
 | # | Item | Impact | Effort | Status |
 |---|---|---|---|---|
-| 1 | Replace 154 Bangla placeholder strings; fix Sreemangal location | High | S | PR open |
+| 1 | Replace 153 Bangla placeholder strings and half-English copy; fix Sreemangal location; hide placeholder sections on /project | High | S | PR open |
 | 2 | Per-route Bangla heads (static + runtime), canonicals, Organization/WebSite schema, remove fake telephone and broken hreflang, OG image, clean sitemap | High | M | PR open |
 | 3 | **Emon**: decide hosting and go live on kutircharecofarm.com (deploy + DNS) | High | S | Decision |
 | 4 | **Emon**: unpublish or `noindex` the old GitHub Pages copy (`Kutirchar-EcoFarm` repo) | High | S | Decision |
 | 5 | After go-live: Search Console (verify, submit sitemap), Bing Webmaster Tools | High | S | After #3 |
-| 6 | **Emon**: real copy for the four "Bangladesh context" subtitles and the duplicated "What is" paragraph on /project | Med | S | Needs facts |
+| 6 | **Emon**: real copy for the four hidden "Bangladesh context" sections on /project (dairy, climate, community, food security), then show them again | Med | S | Needs facts |
 | 7 | Remove leftover cattle/dairy wording in README and the Ecosystem page | Med | S | Ready |
 | 8 | Guides section: `/guides/` route with Article schema, Bangla-first, sources block (DLS, BLRI, peer-reviewed), author/reviewer line, date | High | M | Ready to build |
 | 9 | Guide 1: ছাগল পালন পদ্ধতি: বাংলাদেশে শুরু করার ধাপে ধাপে গাইড (goat farming 2,400, KD 23) | High | M | After #8 |
@@ -28,4 +28,4 @@ Ranked by impact ÷ effort. One topic per PR. **Emon** = needs his decision or f
 - Evidence first (AI_BRAND_GUIDELINES.md): no placeholder text, no invented numbers, contacts, prices or certifications.
 - Never present Next/Later products as available.
 - Guides inform; they must not claim the farm already does what the guide describes.
-- This site never mentions or links Emon's other businesses or his personal site.
+- No links to or mentions of unrelated businesses or personal sites.

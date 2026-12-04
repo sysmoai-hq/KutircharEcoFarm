@@ -1,23 +1,23 @@
 keyword,script,cluster,intent,search_volume_bd,competition,target_url,page_status,priority,source
-কুটিরচর ইকোফার্ম,bn,brand,navigational,n/a,n/a,/,live,P1,semrush phrase_these (no data)
-কুটিরচর ইকোফার্ম সিরাজগঞ্জ,bn,brand,navigational,n/a,n/a,/project,live,P1,not queried (repo brand.ts)
-kutirchar ecofarm,en,brand,navigational,n/a,n/a,/,live,P1,semrush phrase_these (no data)
-kutircharecofarm,en,brand,navigational,n/a,n/a,/,live,P2,not queried (repo brand.ts domain)
-kutirchar sirajganj,en,brand,navigational,n/a,n/a,/project,live,P2,not queried (repo brand.ts location)
-সিরাজগঞ্জ,bn,farm-about-local,informational,10,0.33,/project,live,P3,semrush phrase_these
-কামারখন্দ সিরাজগঞ্জ,bn,farm-about-local,informational,n/a,n/a,/project,live,P2,not queried
-সিরাজগঞ্জে খামার,bn,farm-about-local,local,n/a,n/a,/project,live,P2,not queried
-খামার,bn,farm-about-local,informational,30,0.33,/project,live,P3,semrush phrase_these
-এগ্রো ফার্ম,bn,farm-about-local,informational,n/a,n/a,/project,live,P3,semrush phrase_these (no data)
-সমন্বিত খামার,bn,farm-about-local,informational,n/a,n/a,/ecosystem,live,P2,not queried
-চক্রাকার কৃষি খামার,bn,farm-about-local,informational,n/a,n/a,/ecosystem,live,P2,not queried (repo ecosystem copy)
-sirajganj,en,farm-about-local,informational,60500,0.33,/project,live,P3,semrush phrase_these (generic city term; use in title/schema only)
-kamarkhanda,en,farm-about-local,informational,260,0.33,/project,live,P2,semrush phrase_these
-farm in sirajganj,en,farm-about-local,local,n/a,n/a,/project,live,P2,semrush phrase_these (no data)
-agro farm in bangladesh,en,farm-about-local,informational,30,0.33,/project,live,P2,semrush phrase_these
-agro farm,en,farm-about-local,informational,1300,0.33,/project,live,P3,semrush phrase_these (generic)
-integrated farming,en,farm-about-local,informational,30,0.33,/ecosystem,live,P2,semrush phrase_these
-smart farm,en,farm-about-local,informational,30,0.07,/project,live,P3,semrush phrase_these
+কুটিরচর ইকোফার্ম,bn,brand,navigational,n/a,n/a,/,exists,P1,semrush phrase_these (no data)
+কুটিরচর ইকোফার্ম সিরাজগঞ্জ,bn,brand,navigational,n/a,n/a,/project,exists,P1,not queried (repo brand.ts)
+kutirchar ecofarm,en,brand,navigational,n/a,n/a,/,exists,P1,semrush phrase_these (no data)
+kutircharecofarm,en,brand,navigational,n/a,n/a,/,exists,P2,not queried (repo brand.ts domain)
+kutirchar sirajganj,en,brand,navigational,n/a,n/a,/project,exists,P2,not queried (repo brand.ts location)
+সিরাজগঞ্জ,bn,farm-about-local,informational,10,0.33,/project,exists,P3,semrush phrase_these
+কামারখন্দ সিরাজগঞ্জ,bn,farm-about-local,informational,n/a,n/a,/project,exists,P2,not queried
+সিরাজগঞ্জে খামার,bn,farm-about-local,local,n/a,n/a,/project,exists,P2,not queried
+খামার,bn,farm-about-local,informational,30,0.33,/project,exists,P3,semrush phrase_these
+এগ্রো ফার্ম,bn,farm-about-local,informational,n/a,n/a,/project,exists,P3,semrush phrase_these (no data)
+সমন্বিত খামার,bn,farm-about-local,informational,n/a,n/a,/ecosystem,exists,P2,not queried
+চক্রাকার কৃষি খামার,bn,farm-about-local,informational,n/a,n/a,/ecosystem,exists,P2,not queried (repo ecosystem copy)
+sirajganj,en,farm-about-local,informational,60500,0.33,/project,exists,P3,semrush phrase_these (generic city term; use in title/schema only)
+kamarkhanda,en,farm-about-local,informational,260,0.33,/project,exists,P2,semrush phrase_these
+farm in sirajganj,en,farm-about-local,local,n/a,n/a,/project,exists,P2,semrush phrase_these (no data)
+agro farm in bangladesh,en,farm-about-local,informational,30,0.33,/project,exists,P2,semrush phrase_these
+agro farm,en,farm-about-local,informational,1300,0.33,/project,exists,P3,semrush phrase_these (generic)
+integrated farming,en,farm-about-local,informational,30,0.33,/ecosystem,exists,P2,semrush phrase_these
+smart farm,en,farm-about-local,informational,30,0.07,/project,exists,P3,semrush phrase_these
 ছাগলের খামার,bn,goat-breeding,commercial,n/a,n/a,/goat-breeding,planned – publish only when product exists,P1,semrush phrase_these (no data)
 ছাগলের জাত উন্নয়ন,bn,goat-breeding,informational,n/a,n/a,/goat-breeding,planned – publish only when product exists,P1,not queried (repo tagline bn.json:8)
 ছাগলের জাত,bn,goat-breeding,informational,n/a,n/a,/guides/chagoler-jat,new,P2,semrush phrase_these (no data)
@@ -65,10 +65,10 @@ organic fertilizer,en,bio-slurry,commercial,140,0.33,/bio-slurry,planned – pub
 ছাগল পালন প্রশিক্ষণ,bn,training,commercial,0,0,/training,planned – publish only when product exists,P2,semrush phrase_these
 খামার ব্যবস্থাপনা প্রশিক্ষণ,bn,training,commercial,n/a,n/a,/training,planned – publish only when product exists,P3,not queried
 goat farming training,en,training,commercial,20,0,/training,planned – publish only when product exists,P2,semrush phrase_these
-খামার পরামর্শ,bn,consultation-partnership,commercial,n/a,n/a,/products,live,P2,not queried (repo products.now2)
-খামারে অংশীদারিত্ব,bn,consultation-partnership,commercial,n/a,n/a,/contact,live,P3,not queried (repo products.now3)
+খামার পরামর্শ,bn,consultation-partnership,commercial,n/a,n/a,/products,exists,P2,not queried (repo products.now2)
+খামারে অংশীদারিত্ব,bn,consultation-partnership,commercial,n/a,n/a,/contact,exists,P3,not queried (repo products.now3)
 খামার পরিদর্শন,bn,agro-visit-local,transactional,n/a,n/a,/site-visit,new,P2,not queried (repo products.now4 / faq.q7)
 farm visit,en,agro-visit-local,transactional,10,0.33,/site-visit,new,P3,semrush phrase_these
 agro tourism,en,agro-visit-local,informational,20,0.33,/site-visit,new,P3,semrush phrase_these (visits are appointment-only; not a tourism product)
-সৌরশক্তি চালিত খামার,bn,solar-infra,informational,n/a,n/a,/digital,live,P3,not queried (solar is farm infrastructure; not sold)
-solar irrigation,en,solar-infra,informational,20,0.33,/digital,live,P3,semrush phrase_these (infrastructure only)
+সৌরশক্তি চালিত খামার,bn,solar-infra,informational,n/a,n/a,/digital,exists,P3,not queried (solar is farm infrastructure; not sold)
+solar irrigation,en,solar-infra,informational,20,0.33,/digital,exists,P3,semrush phrase_these (infrastructure only)
