@@ -5,7 +5,7 @@
   "packageManager": "pnpm@9.15.9",
   "type": "module",
   "scripts": {
-    "build": "vite build",
+    "build": "vite build && node scripts/seo-static-heads.mjs",
     "typecheck": "tsc --noEmit",
     "dev": "vite"
   },

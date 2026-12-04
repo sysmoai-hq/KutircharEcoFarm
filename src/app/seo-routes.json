@@ -1,0 +1,136 @@
+{
+  "site": "https://kutircharecofarm.com",
+  "routes": {
+    "/": {
+      "bn": {
+        "title": "কুটিরচর ইকোফার্ম | ছাগলভিত্তিক চক্রাকার খামার, সিরাজগঞ্জ",
+        "description": "সিরাজগঞ্জের কামারখন্দে প্রমাণভিত্তিক, পর্যায়ক্রমিক খামার: যাচাইকৃত সিমেনে ছাগলের জাত উন্নয়ন, ঘাস-সাইলেজ, বায়োগ্যাস ও বায়ো-স্লারি সার। এখন যাচাই পর্যায়ে।"
+      },
+      "en": {
+        "title": "Kutirchar EcoFarm | Goat-First Circular Farm, Sirajganj",
+        "description": "A proof-based, phased farm in Kamarkhanda, Sirajganj: goat breeding with verified semen, grass and silage, biogas and bio-slurry. Now in verification."
+      }
+    },
+    "/project": {
+      "bn": {
+        "title": "প্রকল্প পরিচিতি | কুটিরচর ইকোফার্ম",
+        "description": "কুটিরচর ইকোফার্ম কী, কেন আর কোথায়: সিরাজগঞ্জের কুটিরচরে ছয় পর্যায়ের প্রমাণভিত্তিক খামার পরিকল্পনা, জমির অবস্থা ও পর্যায়ের রোডম্যাপ।"
+      },
+      "en": {
+        "title": "The Project | Kutirchar EcoFarm",
+        "description": "What Kutirchar EcoFarm is, why it exists and where: a six-phase, proof-based farm plan in Kutirchar, Sirajganj, with land status and the phase roadmap."
+      }
+    },
+    "/proof": {
+      "bn": {
+        "title": "প্রমাণ ও নিয়ন্ত্রণ | কুটিরচর ইকোফার্ম",
+        "description": "যাচাই নিরীক্ষার খতিয়ান, থামার নিয়ম, জমির জোন ও প্রমাণ প্যাকের অবস্থা: ব্যাংক, সরকার ও বিনিয়োগকারীদের জন্য সব খোলা ঘাটতি প্রকাশ্যে।"
+      },
+      "en": {
+        "title": "Proof and Governance | Kutirchar EcoFarm",
+        "description": "Verification audit ledger, stop rules, land zones and evidence-pack status: every open gap shown publicly for banks, government and investors."
+      }
+    },
+    "/ecosystem": {
+      "bn": {
+        "title": "চক্রাকার খামার ব্যবস্থা | কুটিরচর ইকোফার্ম",
+        "description": "গোবর থেকে বায়োগ্যাস, বায়ো-স্লারি থেকে সার, সার থেকে ঘাস ও সাইলেজ: কুটিরচর ইকোফার্মের চক্রাকার ব্যবস্থা কীভাবে কাজ করবে।"
+      },
+      "en": {
+        "title": "The Circular Ecosystem | Kutirchar EcoFarm",
+        "description": "Manure to biogas, bio-slurry to fertiliser, fertiliser to grass and silage: how the Kutirchar EcoFarm circular system is designed to work."
+      }
+    },
+    "/products": {
+      "bn": {
+        "title": "পণ্য ও সেবা | কুটিরচর ইকোফার্ম",
+        "description": "এখন পাওয়া যায়: পরামর্শ, অংশীদারিত্ব, বিক্রেতা অনবোর্ডিং ও অ্যাপয়েন্টমেন্টে সাইট পরিদর্শন। ছাগলের নিউক্লিয়াস, সাইলেজ ও বায়ো-স্লারি আসবে শর্ত পূরণের পর।"
+      },
+      "en": {
+        "title": "Products and Services | Kutirchar EcoFarm",
+        "description": "Available now: consultation, partnerships, vendor onboarding and site visits by appointment. Goat nucleus, silage and bio-slurry follow once their phase gates pass."
+      }
+    },
+    "/digital": {
+      "bn": {
+        "title": "ডিজিটাল অবকাঠামো | কুটিরচর ইকোফার্ম",
+        "description": "গ্রামীণ খামারে সংযোগ, সোলার ব্যাকআপ, CCTV ও মনিটরিং: কুটিরচর ইকোফার্মের ৩-মডিউলের ডিজিটাল পরিকল্পনা ও স্থাপনের ক্রম।"
+      },
+      "en": {
+        "title": "Digital Infrastructure | Kutirchar EcoFarm",
+        "description": "Connectivity, solar backup, CCTV and monitoring for a rural farm: the three-module digital plan and installation sequence."
+      }
+    },
+    "/updates": {
+      "bn": {
+        "title": "আপডেট ও রিপোর্ট | কুটিরচর ইকোফার্ম",
+        "description": "তারিখসহ, প্রমাণের উল্লেখসহ প্রকল্পের অগ্রগতি: কী যুক্ত হলো, কী বাকি, আর পরের ৩০ দিনে কী হবে।"
+      },
+      "en": {
+        "title": "Updates and Reports | Kutirchar EcoFarm",
+        "description": "Date-stamped, evidence-referenced project progress: what was added, what is still open and what comes in the next 30 days."
+      }
+    },
+    "/contact": {
+      "bn": {
+        "title": "যোগাযোগ ও অংশীদারিত্ব | কুটিরচর ইকোফার্ম",
+        "description": "অংশীদারিত্ব, পরামর্শ, বিক্রেতা বা সাইট পরিদর্শনের অনুরোধ পাঠান। ঠিকানা: কুটিরচর, ভদ্রাঘাট, কামারখন্দ, সিরাজগঞ্জ।"
+      },
+      "en": {
+        "title": "Contact and Partnership | Kutirchar EcoFarm",
+        "description": "Send a partnership, consultation, vendor or site-visit inquiry. Location: Kutirchar, Bhadraghat, Kamarkhanda, Sirajganj, Bangladesh."
+      }
+    },
+    "/faq": {
+      "bn": {
+        "title": "সাধারণ প্রশ্ন ও উত্তর | কুটিরচর ইকোফার্ম",
+        "description": "কুটিরচর ইকোফার্মের পর্যায়, জমি, পণ্য, অংশীদারিত্ব ও সাইট পরিদর্শন নিয়ে প্রায়ই জিজ্ঞাসিত প্রশ্নের উত্তর।"
+      },
+      "en": {
+        "title": "FAQ | Kutirchar EcoFarm",
+        "description": "Answers to common questions about Kutirchar EcoFarm's phases, land, products, partnerships and site visits."
+      }
+    },
+    "/privacy": {
+      "bn": {
+        "title": "গোপনীয়তা নীতি | কুটিরচর ইকোফার্ম",
+        "description": "আমরা কী তথ্য নিই, কী কখনো নিই না বা প্রকাশ করি না, আর কুকি নিয়ে কুটিরচর ইকোফার্মের নীতি।"
+      },
+      "en": {
+        "title": "Privacy Policy | Kutirchar EcoFarm",
+        "description": "What Kutirchar EcoFarm collects, what it never requests or publishes, and its cookie policy."
+      }
+    },
+    "/executive-summary": {
+      "bn": {
+        "title": "নির্বাহী সারসংক্ষেপ | কুটিরচর ইকোফার্ম",
+        "description": "এক পাতায় কুটিরচর ইকোফার্ম: ছাগলভিত্তিক জাত উন্নয়ন ও বায়োগ্যাসের পর্যায়ক্রমিক পাইলট পরিকল্পনা, যেখানে যাচাইকৃত আয়কে অগ্রাধিকার দেওয়া হয়।"
+      },
+      "en": {
+        "title": "Executive Summary | Kutirchar EcoFarm",
+        "description": "Kutirchar EcoFarm on one page: a phased pilot plan for goat-first breed improvement and biogas that prioritises verified income."
+      }
+    },
+    "/brand-guide": {
+      "noindex": true,
+      "bn": {
+        "title": "ব্র্যান্ড গাইড | কুটিরচর ইকোফার্ম",
+        "description": "কুটিরচর ইকোফার্মের ব্র্যান্ড পরিচিতি নির্দেশিকা।"
+      },
+      "en": {
+        "title": "Brand Guide | Kutirchar EcoFarm",
+        "description": "Kutirchar EcoFarm brand identity guide."
+      }
+    }
+  },
+  "notFound": {
+    "bn": {
+      "title": "পাতা পাওয়া যায়নি | কুটিরচর ইকোফার্ম",
+      "description": "আপনি যে পাতাটি খুঁজছেন তা নেই।"
+    },
+    "en": {
+      "title": "Page Not Found | Kutirchar EcoFarm",
+      "description": "The page you are looking for does not exist."
+    }
+  }
+}
